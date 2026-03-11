@@ -1,0 +1,11 @@
+{
+  "name": "Emer_alvarado_ink",
+  "path": "C:\\Users\\humbe\\Selling Websites\\Emer_alvarado_ink",
+  "passed": true,
+  "issues": [],
+  "warnings": [
+    "Possible placeholder text: 'placeholder' found 2 times",
+    "Possible placeholder text: 'TODO' found 1 times"
+  ],
+  "score": 95
+}
